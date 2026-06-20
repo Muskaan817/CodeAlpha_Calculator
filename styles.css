@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background: #505e71;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cal{
+    background: #3a4452;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid white;
+}
+
+.cal form input{
+    border: 1px solid white;
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    background: transparent;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+    box-shadow: -8px -8px 15px rgba(255,255,255,0.1),
+                 5px 5px 15px rgba(0,0,0,0.2);
+}
+
+.cal form input:hover{
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+form .dis{
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0;
+}
+
+form .dis input{
+    flex: 1;
+    height: 80px;
+    text-align: right;
+    font-size: 45px;
+    padding-right: 15px;
+    box-shadow: none;
+}
+
+.ac,.dl{
+    color: #33ffd8;
+}
+
+.eq{
+    width: 145px !important;
+    color: #ff6b6b;
+}
+
+@media (max-width: 400px){
+
+    .cal{
+        padding: 15px;
+    }
+
+    .cal form input{
+        width: 45px;
+        height: 45px;
+        font-size: 16px;
+        margin: 6px;
+    }
+
+    form .dis input{
+        font-size: 28px;
+        height: 60px;
+    }
+
+    .eq{
+        width: 100px !important;
+    }
+}
+
+.btn{
+  border: 1px solid white;
+}
