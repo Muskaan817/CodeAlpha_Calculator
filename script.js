@@ -13,7 +13,11 @@ document.querySelectorAll(".btn").forEach(button => {
 
 document.querySelector(".eq").addEventListener("click", () => {
     try {
-        display.value = eval(display.value);
+        let expression = display.value
+            .replace(/x/g, "*")
+            .replace(/÷/g, "/");
+
+        display.value = eval(expression);
     } catch {
         display.value = "Error";
     }
